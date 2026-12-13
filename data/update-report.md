@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-12-12T15:24:54.348Z
+Generated at: 2026-12-13T14:12:16.135Z
 
 ## Summary
 
@@ -50,9 +50,9 @@ Generated at: 2026-12-12T15:24:54.348Z
 - DeepSeek / api-pricing: HTTP 200, 2131 chars, parser=deepseekPricing
 - 智谱 AI / api-pricing: HTTP 200, 125 chars, parser=none
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
-- Kimi / api-pricing: HTTP 200, 112993 chars, parser=none
+- Kimi / api-pricing: HTTP 200, 113125 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 35 chars, parser=none
-- MiniMax / pricing-overview: HTTP 200, 114236 chars, parser=none
+- MiniMax / pricing-overview: HTTP 200, 115303 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 801 chars, parser=none
 - 美团 LongCat / official-entry: HTTP 200, 4059 chars, parser=none
 - 美团 LongCat / api-docs: HTTP 200, 2345 chars, parser=none
