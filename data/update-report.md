@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-12-15T20:03:30.894Z
+Generated at: 2026-12-16T12:07:18.945Z
 
 ## Summary
 
@@ -53,15 +53,15 @@ Generated at: 2026-12-15T20:03:30.894Z
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
 - Kimi / api-pricing: HTTP 200, 113864 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 35 chars, parser=none
-- MiniMax / pricing-overview: HTTP 200, 122229 chars, parser=none
+- MiniMax / pricing-overview: HTTP 200, 122947 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 801 chars, parser=none
 - 美团 LongCat / official-entry: HTTP 200, 4059 chars, parser=none
 - 美团 LongCat / api-docs: HTTP 200, 2345 chars, parser=none
 - 小米 MiMo / token-plan-subscription: HTTP 404, 37 chars, parser=mimoTokenPlan
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
-- 阿里百炼 / model-release: HTTP 200, 14553 chars, parser=none
-- 阿里百炼 / api-pricing: HTTP 200, 93851 chars, parser=none
+- 阿里百炼 / model-release: HTTP 200, 14436 chars, parser=none
+- 阿里百炼 / api-pricing: HTTP 200, 93959 chars, parser=none
 - 阿里百炼 / code-plan: HTTP 200, 3684 chars, parser=none
 - 阿里百炼 / token-plan: HTTP 200, 6533 chars, parser=aliyunTokenPlan
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
