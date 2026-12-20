@@ -1,13 +1,13 @@
 # Official Price Update Report
 
-Generated at: 2026-12-19T05:57:18.176Z
+Generated at: 2026-12-20T05:56:28.026Z
 
 ## Summary
 
 - Sources checked: 20
 - Parsed API models: 0
 - Parsed plans: 0
-- Review items: 25
+- Review items: 26
 - Fetch failures: 3
 
 ## Parsed Plans
@@ -32,6 +32,7 @@ Generated at: 2026-12-19T05:57:18.176Z
 - [medium] MiniMax / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.minimaxi.com/subscribe/token-plan)
 - [high] 美团 LongCat / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://longcat.chat/platform/docs/zh/)
 - [medium] 美团 LongCat / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://longcat.chat/platform/docs/zh/)
+- [high] 美团 LongCat / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://longcat.chat/platform/docs/zh/APIDocs.html)
 - [medium] 美团 LongCat / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://longcat.chat/platform/docs/zh/APIDocs.html)
 - [high] 小米 MiMo / fetch-failed: 无法抓取官方来源：HTTP 404 (https://platform.xiaomimimo.com/static/docs/tokenplan/subscription.md)
 - [high] 小米 MiMo / fetch-failed: 无法抓取官方来源：HTTP 404 (https://platform.xiaomimimo.com/static/docs/pricing.md)
@@ -55,8 +56,8 @@ Generated at: 2026-12-19T05:57:18.176Z
 - Kimi / membership-plan-subscription: HTTP 200, 35 chars, parser=none
 - MiniMax / pricing-overview: HTTP 200, 99537 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 801 chars, parser=none
-- 美团 LongCat / official-entry: HTTP 200, 4244 chars, parser=none
-- 美团 LongCat / api-docs: HTTP 200, 2351 chars, parser=none
+- 美团 LongCat / official-entry: HTTP 200, 4285 chars, parser=none
+- 美团 LongCat / api-docs: HTTP 200, 2392 chars, parser=none
 - 小米 MiMo / token-plan-subscription: HTTP 404, 37 chars, parser=mimoTokenPlan
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
