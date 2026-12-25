@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-12-24T07:07:08.744Z
+Generated at: 2026-12-25T07:28:28.529Z
 
 ## Summary
 
@@ -52,7 +52,7 @@ Generated at: 2026-12-24T07:07:08.744Z
 - DeepSeek / api-pricing: HTTP 200, 2197 chars, parser=deepseekPricing
 - 智谱 AI / api-pricing: HTTP 200, 125 chars, parser=none
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
-- Kimi / api-pricing: HTTP 200, 114581 chars, parser=none
+- Kimi / api-pricing: HTTP 200, 114601 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 30 chars, parser=none
 - MiniMax / pricing-overview: HTTP 200, 99567 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 889 chars, parser=none
@@ -62,10 +62,10 @@ Generated at: 2026-12-24T07:07:08.744Z
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
 - 阿里百炼 / model-release: HTTP 200, 14447 chars, parser=none
-- 阿里百炼 / api-pricing: HTTP 200, 94046 chars, parser=none
+- 阿里百炼 / api-pricing: HTTP 200, 94642 chars, parser=none
 - 阿里百炼 / code-plan: HTTP 200, 3695 chars, parser=none
 - 阿里百炼 / token-plan: HTTP 200, 6533 chars, parser=aliyunTokenPlan
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
-- 腾讯云 / token-plan: HTTP 200, 4075 chars, parser=none
+- 腾讯云 / token-plan: HTTP 200, 4137 chars, parser=none
 - 京东云 / code-plan: HTTP 500, 91 chars, parser=jdcloudCodingPlan
 - 讯飞星火 / code-plan: HTTP 200, 16771 chars, parser=xfyunCodingPlan
