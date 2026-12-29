@@ -1,13 +1,13 @@
 # Official Price Update Report
 
-Generated at: 2026-12-28T07:48:56.806Z
+Generated at: 2026-12-29T07:55:40.503Z
 
 ## Summary
 
 - Sources checked: 20
 - Parsed API models: 0
 - Parsed plans: 0
-- Review items: 27
+- Review items: 25
 - Fetch failures: 3
 
 ## Parsed Plans
@@ -30,9 +30,7 @@ Generated at: 2026-12-28T07:48:56.806Z
 - [high] MiniMax / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://platform.minimaxi.com/docs/guides/pricing-paygo)
 - [medium] MiniMax / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.minimaxi.com/docs/guides/pricing-paygo)
 - [medium] MiniMax / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.minimaxi.com/subscribe/token-plan)
-- [high] 美团 LongCat / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://longcat.chat/platform/docs/zh/)
 - [medium] 美团 LongCat / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://longcat.chat/platform/docs/zh/)
-- [high] 美团 LongCat / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://longcat.chat/platform/docs/zh/APIDocs.html)
 - [medium] 美团 LongCat / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://longcat.chat/platform/docs/zh/APIDocs.html)
 - [high] 小米 MiMo / fetch-failed: 无法抓取官方来源：HTTP 404 (https://platform.xiaomimimo.com/static/docs/tokenplan/subscription.md)
 - [high] 小米 MiMo / fetch-failed: 无法抓取官方来源：HTTP 404 (https://platform.xiaomimimo.com/static/docs/pricing.md)
@@ -53,7 +51,7 @@ Generated at: 2026-12-28T07:48:56.806Z
 - DeepSeek / api-pricing: HTTP 200, 2161 chars, parser=deepseekPricing
 - 智谱 AI / api-pricing: HTTP 200, 125 chars, parser=none
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
-- Kimi / api-pricing: HTTP 200, 114601 chars, parser=none
+- Kimi / api-pricing: HTTP 200, 114390 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 30 chars, parser=none
 - MiniMax / pricing-overview: HTTP 200, 99567 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 889 chars, parser=none
@@ -62,8 +60,8 @@ Generated at: 2026-12-28T07:48:56.806Z
 - 小米 MiMo / token-plan-subscription: HTTP 404, 37 chars, parser=mimoTokenPlan
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
-- 阿里百炼 / model-release: HTTP 200, 14432 chars, parser=none
-- 阿里百炼 / api-pricing: HTTP 200, 94647 chars, parser=none
+- 阿里百炼 / model-release: HTTP 200, 14421 chars, parser=none
+- 阿里百炼 / api-pricing: HTTP 200, 94923 chars, parser=none
 - 阿里百炼 / code-plan: HTTP 200, 3695 chars, parser=none
 - 阿里百炼 / token-plan: HTTP 200, 6533 chars, parser=aliyunTokenPlan
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
