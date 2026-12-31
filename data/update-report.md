@@ -1,6 +1,6 @@
 # Official Price Update Report
 
-Generated at: 2026-12-30T07:41:05.849Z
+Generated at: 2026-12-31T07:44:29.464Z
 
 ## Summary
 
@@ -27,7 +27,6 @@ Generated at: 2026-12-30T07:41:05.849Z
 - [high] Kimi / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://platform.kimi.com/docs/pricing/chat-k26)
 - [medium] Kimi / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.kimi.com/docs/pricing/chat-k26)
 - [medium] Kimi / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://www.kimi.com/membership/pricing?track_id=ace3f1b9-bb9d-4941-887c-751e4b091694)
-- [high] MiniMax / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://platform.minimaxi.com/docs/guides/pricing-paygo)
 - [medium] MiniMax / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.minimaxi.com/docs/guides/pricing-paygo)
 - [medium] MiniMax / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://platform.minimaxi.com/subscribe/token-plan)
 - [medium] 美团 LongCat / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://longcat.chat/platform/docs/zh/)
@@ -39,6 +38,7 @@ Generated at: 2026-12-30T07:41:05.849Z
 - [medium] 阿里百炼 / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://www.alibabacloud.com/blog/603043)
 - [high] 阿里百炼 / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://help.aliyun.com/zh/model-studio/model-pricing)
 - [medium] 阿里百炼 / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://help.aliyun.com/zh/model-studio/model-pricing)
+- [high] 阿里百炼 / source-changed: 官方来源内容发生变化，但尚未实现结构化解析器，请人工复核价格表。 (https://help.aliyun.com/zh/model-studio/coding-plan)
 - [medium] 阿里百炼 / parser-missing: 已抓取官方页面快照，但还没有对应解析器；该厂商价格不得自动发布。 (https://help.aliyun.com/zh/model-studio/coding-plan)
 - [high] 阿里百炼 / parse-failed: 抓取成功，但未能从官方页面解析 标准坐席 的完整价格或上下文信息。 (https://help.aliyun.com/zh/model-studio/token-plan-overview)
 - [high] 百度千帆 / parse-failed: 抓取成功，但未能从官方页面解析 Coding Plan Lite/Pro 的完整价格或上下文信息。 (https://cloud.baidu.com/product/codingplan.html)
@@ -51,7 +51,7 @@ Generated at: 2026-12-30T07:41:05.849Z
 - DeepSeek / api-pricing: HTTP 200, 2161 chars, parser=deepseekPricing
 - 智谱 AI / api-pricing: HTTP 200, 125 chars, parser=none
 - 智谱 AI / code-plan-subscription: HTTP 200, 125 chars, parser=none
-- Kimi / api-pricing: HTTP 200, 114390 chars, parser=none
+- Kimi / api-pricing: HTTP 200, 114419 chars, parser=none
 - Kimi / membership-plan-subscription: HTTP 200, 30 chars, parser=none
 - MiniMax / pricing-overview: HTTP 200, 99567 chars, parser=none
 - MiniMax / token-plan: HTTP 200, 889 chars, parser=none
@@ -60,9 +60,9 @@ Generated at: 2026-12-30T07:41:05.849Z
 - 小米 MiMo / token-plan-subscription: HTTP 404, 37 chars, parser=mimoTokenPlan
 - 小米 MiMo / api-pricing: HTTP 404, 37 chars, parser=mimoPricing
 - 火山方舟 / code-plan-subscription: HTTP 200, 6426 chars, parser=none
-- 阿里百炼 / model-release: HTTP 200, 14357 chars, parser=none
-- 阿里百炼 / api-pricing: HTTP 200, 95521 chars, parser=none
-- 阿里百炼 / code-plan: HTTP 200, 3695 chars, parser=none
+- 阿里百炼 / model-release: HTTP 200, 14350 chars, parser=none
+- 阿里百炼 / api-pricing: HTTP 200, 96097 chars, parser=none
+- 阿里百炼 / code-plan: HTTP 200, 3693 chars, parser=none
 - 阿里百炼 / token-plan: HTTP 200, 6533 chars, parser=aliyunTokenPlan
 - 百度千帆 / code-plan: HTTP 200, 2076 chars, parser=baiduCodingPlan
 - 腾讯云 / token-plan: HTTP 200, 4139 chars, parser=none
